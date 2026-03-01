@@ -1,0 +1,6 @@
+anthropic
+pdfplumber
+pandas
+openpyxl
+python-dotenv
+pydantic

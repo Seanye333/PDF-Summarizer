@@ -1,0 +1,23 @@
+# Environment / secrets
+.env
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# PDF files (likely contain personal/sensitive data)
+pdfs/
+*.pdf
+
+# Output files
+*.xlsx
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
